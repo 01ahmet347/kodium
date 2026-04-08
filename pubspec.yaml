@@ -1,0 +1,42 @@
+name: kodium_ultimate_edition
+description: A quiz game for coders.
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Temel Paketler
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2 # ÇÖZÜM: Kısıtlama 0.20.2 olarak ayarlandı.
+  
+  url_launcher: ^6.2.2
+  shared_preferences: ^2.2.2
+  
+  # UI/Animasyon Paketleri
+  confetti: ^0.7.0
+  google_fonts: ^6.1.0
+  font_awesome_flutter: ^10.7.0
+  animate_do: ^3.3.4
+
+  # Grafik Paketi
+  fl_chart: ^0.66.0
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  
+flutter:
+  uses-material-design: true
+  
+  # 👇 DÜZELTİLMİŞ VE KESİN DOĞRU YAPILANDIRMA 👇
+  assets:
+    - assets/data/questions.json
+  # 👆 BU YAPIDA, assets'TEN SONRA 2 BOŞLUK, '-' İLE BAŞLAYAN YOLDAN SONRA 4 BOŞLUK VARDIR.
